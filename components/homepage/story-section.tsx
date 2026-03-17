@@ -24,12 +24,12 @@ const storySteps: StoryStep[] = [
 ];
 
 const team: TeamMember[] = [
-  // {
-  //   name: "Ankit Kalirawana",
-  //   role: "Backend Developer",
-  //   img: "/assets/ankit.webp",
-  //   link: "https://www.linkedin.com/in/divinelydeveloper/",
-  // },
+  {
+    name: "Ankit Kalirawana",
+    role: "Software Developer",
+    img: "/assets/ankit.webp",
+    link: "https://www.linkedin.com/in/divinelydeveloper/",
+  },
   {
     name: "Nitin Kumar",
     role: "Product Designer",
@@ -41,6 +41,12 @@ const team: TeamMember[] = [
     role: "Creative Director",
     img: "/assets/vanshita.webp",
     link: "https://www.linkedin.com/in/vanshita-karwani-08090722b/",
+  },
+  {
+    name: "Shruti Rajbhar",
+    role: "Visual Designer",
+    img: "/assets/shruti.jpg",
+    link: "https://www.linkedin.com/in/shruti-rajbhar-176b6927b/",
   },
   // {
   //   name: "Chhavi Paliwal",
